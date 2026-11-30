@@ -1,0 +1,13 @@
+{
+  "name": "agy-gemini-studio",
+  "displayName": "Gemini Studio",
+  "version": "1.0.0",
+  "description": "Native Antigravity UI aesthetics and productivity plugin featuring Astral light/dark palettes, Gemini 4 Periodic Table model picker, Chibi Gemini-chan companion, effort stepper, and persistent 3-column studio sidecar.",
+  "logo": "assets/logo.svg",
+  "author": "kitkopika (based on MIT-licensed agy-claude-studio)",
+  "suggestedPrompts": [
+    "Walk me through Gemini Studio initial setup",
+    "Configure mobile push notifications for long runs",
+    "Run Gemini Studio diagnostics"
+  ]
+}

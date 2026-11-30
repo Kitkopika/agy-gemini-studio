@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "agy-gemini-studio-host": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/plugin/mcp-host.js"
+      ],
+      "env": {
+        "AGY_GEMINI_STUDIO_PLUGIN_DATA": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+# Runtime / watcher / MCP host state
+.mcp-hosts/
+.watch.lock.json
+.watch.pid
+watch.log
+*.log
+
+# Dependencies & env
+node_modules/
+.env
+.env.*
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+*.swp
+*~

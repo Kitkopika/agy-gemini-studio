@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "updatedAt": "2026-11-28",
+  "protocol": [
+    "[data-ag-gs-no-i18n]",
+    "[data-ag-no-i18n]",
+    ".notranslate",
+    "[translate=\"no\"]"
+  ],
+  "plugins": [
+    {
+      "id": "antigravity-usage-monitor",
+      "name": "Usage Monitor",
+      "selectors": [
+        "[id^=\"ag-usage-monitor\"]",
+        "[class^=\"ag-usage-monitor\"]"
+      ]
+    }
+  ]
+}

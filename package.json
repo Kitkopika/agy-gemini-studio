@@ -1,0 +1,15 @@
+{
+  "name": "agy-gemini-studio",
+  "version": "1.0.0",
+  "description": "Gemini Studio (agy-gemini-studio) - Native Antigravity UI aesthetics plugin with Astral palettes, Gemini 4 Periodic Table picker, Chibi Gemini-chan mascot, and persistent studio sidecar.",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "launch": "node src/inject.js --launch",
+    "relaunch": "node src/inject.js --launch --relaunch",
+    "managed": "node src/inject.js --managed",
+    "inject": "node src/inject.js",
+    "watch": "node src/inject.js --watch",
+    "remove": "node src/remove.js"
+  }
+}
